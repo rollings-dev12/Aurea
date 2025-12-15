@@ -13,10 +13,10 @@ const RealSkin = () => {
             className="w-full h-full object-cover object-[50%_20%]"
           />
           <div className="absolute top-10 left-5 z-30 max-w-100 text-white">
-            <h1 className="sm:text-sm md:text-[40px] text-green-950 font-bold">
+            <h1 className="sm:text-[25px] md:text-[40px] text-green-950 font-bold">
               Skin-Care for Every Shade of Beautiful
             </h1>
-            <p className="mt-2 text-sm text-gray-900 ">
+            <p className="mt-2 sm:text-[19px] md:text-sm text-gray-900 ">
               Gentle, effective, and made for you. Because healthy skin is
               always in.
             </p>
