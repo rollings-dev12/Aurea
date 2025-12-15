@@ -5,7 +5,7 @@ import OurCollection from "../Components/OurCollection";
 import Star from "../Ui/Star";
 import MinAbout from "../Components/MinAbout";
 import Testimonials from "../Components/Testimonials";
-import OurCommunity from "../Components/OurCommunity.JSX";
+import OurCommunity from "../Components/OurCommunity";
 import RealSkin from "../Components/RealSkin";
 import NewProduct from "../Components/NewProduct";
 import Trending from "../Components/Trending";
